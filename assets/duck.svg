@@ -1,0 +1,17 @@
+<!-- assets/duck.svg -->
+<svg xmlns="http://www.w3.org/2000/svg" width="200" height="160" viewBox="0 0 200 160" preserveAspectRatio="xMidYMid meet">
+  <!-- corpo -->
+  <ellipse cx="100" cy="85" rx="60" ry="36" fill="#FFD24D" stroke="#B58100" stroke-width="2"/>
+  <!-- cabeça -->
+  <circle cx="60" cy="55" r="28" fill="#FFD24D" stroke="#B58100" stroke-width="2"/>
+  <!-- olho -->
+  <circle cx="53" cy="50" r="5" fill="#000"/>
+  <!-- bico -->
+  <path d="M78 60 Q95 66 88 74 Q78 72 72 70 Q74 64 78 60 Z" fill="#FF9B3A" stroke="#B85A00" stroke-width="1"/>
+  <!-- asa -->
+  <path d="M120 70 Q140 80 118 95 Q100 88 120 70 Z" fill="#FFC95F" stroke="#B58100" stroke-width="1"/>
+  <!-- pé 1 -->
+  <path d="M90 118 L102 118 L96 127 Z" fill="#FF9B3A" stroke="#B85A00" stroke-width="1"/>
+  <!-- pé 2 -->
+  <path d="M118 118 L130 118 L124 127 Z" fill="#FF9B3A" stroke="#B85A00" stroke-width="1"/>
+</svg>
